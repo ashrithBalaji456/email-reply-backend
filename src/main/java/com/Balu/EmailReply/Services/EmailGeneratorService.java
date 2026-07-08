@@ -75,7 +75,7 @@ public class EmailGeneratorService {
         StringBuilder prompt=new StringBuilder();
         prompt.append("Generate a proffessional email reply for the following mail.Please don't generate subject for the mail.");
         if(emailRequest.getTone()!=null && !emailRequest.getTone().isEmpty()){
-            prompt.append("Use a").append(emailRequest.getTone()).append("Tone.");
+            prompt.append("Use a").append(emailRequest.getTone()).append("Tone");
         }
         prompt.append("\n Original mail: \n").append(emailRequest.getContent());
         return prompt.toString();
